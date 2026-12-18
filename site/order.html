@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Замовлення | Торговий Двір</title>
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header"><div class="header-in">
+<a class="logo" href="index.html"><img src="images/favicon.svg" alt="">Торговий Двір</a>
+<nav class="nav" aria-label="Головне меню"><ul>
+<li><a href="index.html">Головна</a></li>
+<li><a href="services.html">Послуги &#9662;</a><ul class="sub"><li><a href="services.html#research">Дослідження ринку</a></li><li><a href="services.html#brand">Брендинг і позиціонування</a></li><li><a href="services.html#digital">Інтернет-маркетинг</a></li><li><a href="services.html#retail">Торгівля та мерчандайзинг</a></li></ul></li>
+<li><a href="cases.html">Кейси</a></li>
+<li><a href="media.html">Медіа</a></li>
+<li><a href="order.html" class="active">Замовлення</a></li>
+<li><a href="contacts.html">Контакти</a></li>
+</ul></nav></div></header>
+
+<main class="page">
+<h1>Замовлення та відгук</h1>
+<form action="#" method="post">
+<fieldset><legend>Контактні дані</legend>
+<label for="name">Ім’я</label><input type="text" id="name" name="name" required>
+<label for="email">Електронна пошта</label><input type="email" id="email" name="email" required>
+<label for="phone">Телефон</label><input type="tel" id="phone" name="phone" placeholder="+380">
+</fieldset>
+<fieldset><legend>Замовлення</legend>
+<label for="pack">Пакет послуг</label>
+<select id="pack" name="pack"><option>Старт</option><option>Розвиток</option><option>Повний цикл</option></select>
+<p class="group"><strong>Напрям торгівлі</strong></p>
+<input type="radio" id="r1" name="kind" value="retail" checked><label class="inline" for="r1">Роздріб</label>
+<input type="radio" id="r2" name="kind" value="online"><label class="inline" for="r2">Інтернет-магазин</label>
+<input type="radio" id="r3" name="kind" value="wholesale"><label class="inline" for="r3">Опт</label>
+<p class="group"><strong>Що потрібно</strong></p>
+<input type="checkbox" id="c1" name="need" value="research"><label class="inline" for="c1">Дослідження ринку</label>
+<input type="checkbox" id="c2" name="need" value="brand"><label class="inline" for="c2">Брендинг</label>
+<input type="checkbox" id="c3" name="need" value="ads"><label class="inline" for="c3">Реклама</label>
+<label for="budget">Місячний бюджет, грн</label><input type="number" id="budget" name="budget" min="0" step="1000">
+<label for="msg">Опишіть задачу</label><textarea id="msg" name="msg" rows="5"></textarea>
+</fieldset>
+<button class="btn" type="submit">Надіслати заявку</button>
+</form>
+<h2>Залишити відгук про сайт</h2>
+<form action="#" method="post"><fieldset><legend>Ваш відгук</legend>
+<label for="rate">Оцінка</label>
+<select id="rate" name="rate"><option>5, відмінно</option><option>4, добре</option><option>3, задовільно</option><option>2, погано</option></select>
+<label for="fb">Коментар</label><textarea id="fb" name="fb" rows="4"></textarea></fieldset>
+<button class="btn" type="submit">Надіслати відгук</button></form>
+</main>
+<footer class="footer"><div class="footer-in">
+<div>&copy; 2026 Торговий Двір. Маркетинг для торгівлі.</div>
+<div>Харків &middot; <a href="mailto:hello@torgovy-dvir.example">hello@torgovy-dvir.example</a></div>
+</div></footer>
+</body>
+</html>
